@@ -1,0 +1,21 @@
+# Sample test results for one assessment cycle.
+# status: pass | fail | not_tested
+# This is illustrative data only — no client data.
+
+assessment:
+  name: "Demo assessment cycle Q2"
+  date: "2026-06-03"
+
+results:
+  CTL-001: pass
+  CTL-002: pass
+  CTL-003: pass
+  CTL-004: pass
+  CTL-005: fail          # restore test failed for one system
+  CTL-006: pass
+  CTL-007: pass
+  CTL-008: not_tested    # supplier review scheduled next cycle
+  CTL-009: pass
+  CTL-010: pass
+  CTL-011: pass
+  CTL-012: fail          # resilience test not completed in window

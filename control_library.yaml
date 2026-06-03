@@ -1,0 +1,142 @@
+# control-mapper — Unified Control Library
+# ------------------------------------------------------------------
+# A single internal control, mapped once to multiple frameworks.
+# Test it ONCE, evidence it EVERYWHERE.
+#
+# This is illustrative reference data only. It contains NO client data.
+# Framework references are simplified for demonstration and should be
+# reviewed against the current published standards before real use.
+# ------------------------------------------------------------------
+
+controls:
+  - id: CTL-001
+    title: Access reviews for privileged accounts
+    objective: >
+      Privileged (admin) access is reviewed at least quarterly and
+      removed when no longer required.
+    frameworks:
+      iso27001_2022: ["A.5.18", "A.8.2"]
+      soc2: ["CC6.1", "CC6.3"]
+      nis2: ["Art.21(2)(i)"]
+      dora: ["Art.9"]
+
+  - id: CTL-002
+    title: Multi-factor authentication on remote access
+    objective: >
+      MFA is enforced for all remote and administrative access to
+      in-scope systems.
+    frameworks:
+      iso27001_2022: ["A.5.17", "A.8.5"]
+      soc2: ["CC6.1"]
+      nis2: ["Art.21(2)(j)"]
+      dora: ["Art.9"]
+
+  - id: CTL-003
+    title: Centralised logging and monitoring
+    objective: >
+      Security-relevant events are logged centrally, retained, and
+      reviewed for anomalous activity.
+    frameworks:
+      iso27001_2022: ["A.8.15", "A.8.16"]
+      soc2: ["CC7.2"]
+      nis2: ["Art.21(2)(b)"]
+      dora: ["Art.10"]
+
+  - id: CTL-004
+    title: Incident response plan and severity matrix
+    objective: >
+      A documented incident response plan with a severity matrix and
+      defined escalation paths is maintained and exercised.
+    frameworks:
+      iso27001_2022: ["A.5.24", "A.5.26"]
+      soc2: ["CC7.3", "CC7.4"]
+      nis2: ["Art.21(2)(b)", "Art.23"]
+      dora: ["Art.17"]
+
+  - id: CTL-005
+    title: Backup and restore validation
+    objective: >
+      Backups of critical systems are taken on schedule and restore
+      tests are performed and documented.
+    frameworks:
+      iso27001_2022: ["A.8.13"]
+      soc2: ["A1.2"]
+      nis2: ["Art.21(2)(c)"]
+      dora: ["Art.12"]
+
+  - id: CTL-006
+    title: Business impact analysis and RTO/RPO
+    objective: >
+      A business impact analysis defines RTO/RPO for critical systems,
+      signed off by leadership.
+    frameworks:
+      iso27001_2022: ["A.5.29", "A.5.30"]
+      soc2: ["A1.1"]
+      nis2: ["Art.21(2)(c)"]
+      dora: ["Art.11"]
+
+  - id: CTL-007
+    title: Vulnerability management
+    objective: >
+      Vulnerabilities are identified, risk-ranked, and remediated within
+      defined SLAs.
+    frameworks:
+      iso27001_2022: ["A.8.8"]
+      soc2: ["CC7.1"]
+      nis2: ["Art.21(2)(e)"]
+      dora: ["Art.10"]
+
+  - id: CTL-008
+    title: Third-party / supplier risk management
+    objective: >
+      Critical suppliers are risk-assessed before onboarding and
+      monitored against contractual security obligations.
+    frameworks:
+      iso27001_2022: ["A.5.19", "A.5.22"]
+      soc2: ["CC9.2"]
+      nis2: ["Art.21(2)(d)"]
+      dora: ["Art.28", "Art.30"]
+
+  - id: CTL-009
+    title: Change management with approval gates
+    objective: >
+      Changes to production systems follow a documented change process
+      with risk assessment and approval before deployment.
+    frameworks:
+      iso27001_2022: ["A.8.32"]
+      soc2: ["CC8.1"]
+      nis2: ["Art.21(2)(e)"]
+      dora: ["Art.9"]
+
+  - id: CTL-010
+    title: Encryption of data in transit and at rest
+    objective: >
+      Sensitive data is encrypted in transit and at rest using approved
+      algorithms and managed keys.
+    frameworks:
+      iso27001_2022: ["A.8.24"]
+      soc2: ["CC6.7"]
+      nis2: ["Art.21(2)(h)"]
+      dora: ["Art.9"]
+
+  - id: CTL-011
+    title: Security awareness training
+    objective: >
+      All staff complete role-based security awareness training, tracked
+      to completion.
+    frameworks:
+      iso27001_2022: ["A.6.3"]
+      soc2: ["CC1.4"]
+      nis2: ["Art.21(2)(g)"]
+      dora: ["Art.13"]
+
+  - id: CTL-012
+    title: ICT operational resilience testing
+    objective: >
+      Resilience of critical ICT systems is tested periodically
+      (e.g. failover, tabletop, scenario testing).
+    frameworks:
+      iso27001_2022: ["A.5.30"]
+      soc2: ["A1.3"]
+      nis2: ["Art.21(2)(c)"]
+      dora: ["Art.24", "Art.25"]
